@@ -1,0 +1,32 @@
+{
+  "rnn": {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.9529606869364,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9900550669844662
+  },
+  "transformer": {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.719996649336004,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.027613412228796843,
+    "ratio": 0.998849346593244
+  },
+  "extra": {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 45.19311414382459,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.999671241883784
+  }
+}

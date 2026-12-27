@@ -1,0 +1,2422 @@
+[
+  {
+    "name": "opus-1",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.14702254996583,
+    "grid_seconds": 0.4104438298381865,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.997780882715542
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.21302816449347,
+    "grid_seconds": 0.5819714809767902,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.001808169639188
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 44.51202582638653,
+    "grid_seconds": 0.8415276119485497,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9945754910824361
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 44.611547119342866,
+    "grid_seconds": 0.8415276119485497,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9976986931864881
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 44.60661869229098,
+    "grid_seconds": 0.8415276119485497,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9987671570641901
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 44.69864955557653,
+    "grid_seconds": 0.8415276119485497,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.000328758116216
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.75010102587226,
+    "grid_seconds": 0.8415276119485497,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.001561601052026
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 44.58680668757617,
+    "grid_seconds": 1.0458619620185345,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9869318648804143
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 44.77607232363756,
+    "grid_seconds": 1.0458619620185345,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9926029423851401
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 44.79395470071568,
+    "grid_seconds": 1.0458619620185345,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9950686282567601
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 44.89103688513054,
+    "grid_seconds": 1.0458619620185345,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.997369935070272
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.889049957516036,
+    "grid_seconds": 1.0458619620185345,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.999342483767568
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 44.259295777259915,
+    "grid_seconds": 1.3450941548217088,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9774800690392044
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 44.69318139505852,
+    "grid_seconds": 1.3450941548217088,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9889866031067642
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 44.70000428752318,
+    "grid_seconds": 1.3450941548217088,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9912879099202762
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 44.836844958622024,
+    "grid_seconds": 1.3450941548217088,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9936714062628421
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.81866813524503,
+    "grid_seconds": 1.3450941548217088,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.995397386372976
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 44.11305546930428,
+    "grid_seconds": 1.9372786139138043,
+    "repetition": 0.005917159763313609,
+    "ratio": 0.9736171611736665
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 44.60061827461194,
+    "grid_seconds": 1.9372786139138043,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9867674858223062
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 44.64006476015091,
+    "grid_seconds": 1.9372786139138043,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9907947727459522
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 44.76398288407825,
+    "grid_seconds": 1.9372786139138043,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9925207528560861
+  },
+  {
+    "name": "opus-1",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.782535122059734,
+    "grid_seconds": 1.9372786139138043,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9950686282567601
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.55385610150857,
+    "grid_seconds": 1.0181207221467048,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.999424673296622
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.43778206527239,
+    "grid_seconds": 0.7073312690481544,
+    "repetition": 0.022682445759368838,
+    "ratio": 1.0034519602202678
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.197747402069055,
+    "grid_seconds": 0.9496705119963735,
+    "repetition": 0.01775147928994083,
+    "ratio": 1.0060820251499958
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 44.10433986466439,
+    "grid_seconds": 0.845914440928027,
+    "repetition": 0.020710059171597635,
+    "ratio": 1.0041094764526999
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 44.58127460689595,
+    "grid_seconds": 1.2834527629893273,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.994328922495274
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 44.736047090298136,
+    "grid_seconds": 1.2834527629893273,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.997041176954056
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 44.72554596885713,
+    "grid_seconds": 1.2834527629893273,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.998109640831758
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 44.80788290562594,
+    "grid_seconds": 1.2834527629893273,
+    "repetition": 0.01873767258382643,
+    "ratio": 1.0008218952905399
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.815410512995754,
+    "grid_seconds": 1.2834527629893273,
+    "repetition": 0.01873767258382643,
+    "ratio": 1.00287663351689
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 44.6066359980126,
+    "grid_seconds": 1.8246477430220693,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9796991863236624
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 44.85356435849473,
+    "grid_seconds": 1.8246477430220693,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9850415057121723
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 44.86426495090153,
+    "grid_seconds": 1.8246477430220693,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9890687926358182
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 44.957366324491765,
+    "grid_seconds": 1.8246477430220693,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9920276156817621
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 45.0187998591794,
+    "grid_seconds": 1.8246477430220693,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9949864387277061
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 44.484142595641494,
+    "grid_seconds": 2.5643650330603123,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9766581737486644
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 44.79256052403567,
+    "grid_seconds": 2.5643650330603123,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9826580093696063
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 44.85144294834709,
+    "grid_seconds": 2.5643650330603123,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9867674858223062
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 44.941782634246884,
+    "grid_seconds": 2.5643650330603123,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9898906879263581
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.9860306520018,
+    "grid_seconds": 2.5643650330603123,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9931782690885181
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 44.45100964658115,
+    "grid_seconds": 3.086637325119227,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9736171611736665
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 44.810293547960164,
+    "grid_seconds": 3.086637325119227,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9816717350209583
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 44.8442207515514,
+    "grid_seconds": 3.086637325119227,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9861099695898743
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 44.92240285292096,
+    "grid_seconds": 3.086637325119227,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9912879099202762
+  },
+  {
+    "name": "opus-transformer-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.94447491972663,
+    "grid_seconds": 3.086637325119227,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9949042491986521
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 44.79610572787942,
+    "grid_seconds": 1.2909814268350601,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9924385633270322
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 44.85670131892183,
+    "grid_seconds": 1.2909814268350601,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.995726144489192
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 44.98477406782731,
+    "grid_seconds": 1.2909814268350601,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9974521245993261
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 45.03127114983688,
+    "grid_seconds": 1.2909814268350601,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9995890523547301
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.93005307974995,
+    "grid_seconds": 1.2909814268350601,
+    "repetition": 0.015779092702169626,
+    "ratio": 1.003945097394592
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 44.75775937076372,
+    "grid_seconds": 1.992018016986549,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9820826826662283
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 44.813670467172756,
+    "grid_seconds": 1.992018016986549,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9866031067641983
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 44.91197626538719,
+    "grid_seconds": 1.992018016986549,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9910413413331142
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 44.92023374599479,
+    "grid_seconds": 1.992018016986549,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9936714062628421
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.93464765752692,
+    "grid_seconds": 1.992018016986549,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.998602778006082
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 44.69999570986765,
+    "grid_seconds": 2.385778910946101,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9768225528067724
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 44.856349719019704,
+    "grid_seconds": 2.385778910946101,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9810964083175804
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 44.96932747750849,
+    "grid_seconds": 2.385778910946101,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9851236952412262
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 45.03950598196743,
+    "grid_seconds": 2.385778910946101,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9888222240486562
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 45.003004079063444,
+    "grid_seconds": 2.385778910946101,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9949864387277061
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 44.68579287650762,
+    "grid_seconds": 2.8613624898716807,
+    "repetition": 0.004930966469428008,
+    "ratio": 0.9758362784581245
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 44.840885393331284,
+    "grid_seconds": 2.8613624898716807,
+    "repetition": 0.005917159763313609,
+    "ratio": 0.9806854606723103
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 44.96778202466057,
+    "grid_seconds": 2.8613624898716807,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9850415057121723
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 45.02287424257054,
+    "grid_seconds": 2.8613624898716807,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9887400345196022
+  },
+  {
+    "name": "opus-transformer-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.9630828332966,
+    "grid_seconds": 2.8613624898716807,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9945754910824361
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.34015749042734,
+    "grid_seconds": 1.068831066135317,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9842196104216323
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.13457418794656,
+    "grid_seconds": 0.5829821871593595,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9879181392290622
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.18608075847273,
+    "grid_seconds": 0.7033986069727689,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.0168488534560698
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 40.498717546921284,
+    "grid_seconds": 0.13625834789127111,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.0133147037067478
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.13114244856573,
+    "grid_seconds": 0.6609490828122944,
+    "repetition": 0.020710059171597635,
+    "ratio": 1.002630064929728
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 40.56641539511586,
+    "grid_seconds": 0.5807801010087132,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9903838251006821
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.86959705808789,
+    "grid_seconds": 0.4289175539743155,
+    "repetition": 0.009861932938856016,
+    "ratio": 1.008547711021616
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.54948013801654,
+    "grid_seconds": 0.5965732380282134,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.0073970576148599
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.660953775114194,
+    "grid_seconds": 0.5469903969205916,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9921919947398702
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.192884906156685,
+    "grid_seconds": 0.47906573000364006,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9915344785074381
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.79198309432964,
+    "grid_seconds": 0.5507220700383186,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9930138900304101
+  },
+  {
+    "name": "distill-1",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.62913439979065,
+    "grid_seconds": 0.5597864971496165,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9859455905317662
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.563192172055864,
+    "grid_seconds": 0.5603390540927649,
+    "repetition": 0.016765285996055226,
+    "ratio": 1.0
+  },
+  {
+    "name": "soft-t1",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.19519794004297,
+    "grid_seconds": 0.5402128358837217,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.00164379058108
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.48227733980954,
+    "grid_seconds": 0.5242241600062698,
+    "repetition": 0.013806706114398421,
+    "ratio": 1.000246568587162
+  },
+  {
+    "name": "soft-t2",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 42.34432246468938,
+    "grid_seconds": 0.3039285219274461,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0127393770033697
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 41.26098041901286,
+    "grid_seconds": 0.8776590640190989,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9706583381277225
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 41.55303737526152,
+    "grid_seconds": 0.8776590640190989,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9768225528067724
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 41.64054230835834,
+    "grid_seconds": 0.8776590640190989,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9782197748006904
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 41.80595060015296,
+    "grid_seconds": 0.8776590640190989,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9812607873756883
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 41.814986035876274,
+    "grid_seconds": 0.8776590640190989,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9849593161831183
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 41.50555958984764,
+    "grid_seconds": 1.4976957070175558,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9542204323169228
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 41.946560233488725,
+    "grid_seconds": 1.4976957070175558,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9617818689898907
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.15783797089685,
+    "grid_seconds": 1.4976957070175558,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9667132407331306
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.215619397818145,
+    "grid_seconds": 1.4976957070175558,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9715624229473165
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 42.252784133500775,
+    "grid_seconds": 1.4976957070175558,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9761650365743404
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 41.42560220472225,
+    "grid_seconds": 2.3369424729608,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9506040930385469
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 41.73651737522983,
+    "grid_seconds": 2.3369424729608,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9590696145311087
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 41.925554578689145,
+    "grid_seconds": 2.3369424729608,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9647406920358347
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.050850722574324,
+    "grid_seconds": 2.3369424729608,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9699186323662365
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.2247174798138,
+    "grid_seconds": 2.3369424729608,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9778088271554204
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 41.405097545106045,
+    "grid_seconds": 2.708899418124929,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.945343963179091
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 41.79126408912044,
+    "grid_seconds": 2.708899418124929,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9548779485493548
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 41.97536632697274,
+    "grid_seconds": 2.708899418124929,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9606312155831347
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.1068269265754,
+    "grid_seconds": 2.708899418124929,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9660557245006987
+  },
+  {
+    "name": "pre-unigram-4096",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 42.28197626280165,
+    "grid_seconds": 2.708899418124929,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9749321936385305
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 42.05606885609997,
+    "grid_seconds": 0.6283081020228565,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.002136927755404
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 42.07092856514461,
+    "grid_seconds": 0.6283081020228565,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.00616421467905
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 42.04686631073619,
+    "grid_seconds": 0.6283081020228565,
+    "repetition": 0.006903353057199211,
+    "ratio": 1.0081367633763458
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 41.96623876955683,
+    "grid_seconds": 0.6283081020228565,
+    "repetition": 0.007889546351084813,
+    "ratio": 1.0117531026547217
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 41.783353261037696,
+    "grid_seconds": 0.6283081020228565,
+    "repetition": 0.007889546351084813,
+    "ratio": 1.0141365989972877
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 42.13157123223062,
+    "grid_seconds": 1.4600873431190848,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9872606229966302
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 42.40461779102444,
+    "grid_seconds": 1.4600873431190848,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9953151968439221
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.472565124817315,
+    "grid_seconds": 1.4600873431190848,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.998849346593244
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.47863789808321,
+    "grid_seconds": 1.4600873431190848,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.005917646091888
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 42.341035629007784,
+    "grid_seconds": 1.4600873431190848,
+    "repetition": 0.013806706114398421,
+    "ratio": 1.0114243445385058
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 41.985515090052594,
+    "grid_seconds": 1.7528823411557823,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9747678145804225
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 42.29212871146896,
+    "grid_seconds": 1.7528823411557823,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9855346428864963
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 42.322449902699695,
+    "grid_seconds": 1.7528823411557823,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9896441193391962
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.57508566464324,
+    "grid_seconds": 1.7528823411557823,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9985205884770281
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.59037133074027,
+    "grid_seconds": 1.7528823411557823,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.005177940330402
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 42.16067627806595,
+    "grid_seconds": 2.076248897006735,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9727130763540724
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 42.48158525219413,
+    "grid_seconds": 2.076248897006735,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9826580093696063
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 42.48716036164315,
+    "grid_seconds": 2.076248897006735,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9865209172351442
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.68629196294333,
+    "grid_seconds": 2.076248897006735,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.995726144489192
+  },
+  {
+    "name": "bigru-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 42.75243123803084,
+    "grid_seconds": 2.076248897006735,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0032053916331058
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 41.43895553976963,
+    "grid_seconds": 1.1508030849508941,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9800279444398784
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 41.62692871318568,
+    "grid_seconds": 1.1508030849508941,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9851236952412262
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 41.70323775231489,
+    "grid_seconds": 1.1508030849508941,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9891509821648722
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 41.8052888048915,
+    "grid_seconds": 1.1508030849508941,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9936714062628421
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 41.886850390451855,
+    "grid_seconds": 1.1508030849508941,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9960549026054081
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 41.42103431795798,
+    "grid_seconds": 1.4680535439401865,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9642475548615106
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 41.78249211516826,
+    "grid_seconds": 1.4680535439401865,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9744390564642065
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 41.86385671534828,
+    "grid_seconds": 1.4680535439401865,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9791238596202844
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 41.99456141677316,
+    "grid_seconds": 1.4680535439401865,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9835620941892003
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 41.990593651735004,
+    "grid_seconds": 1.4680535439401865,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9874250020547383
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 41.29195038290822,
+    "grid_seconds": 2.1230776119045913,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9599736993507028
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 41.64170898120286,
+    "grid_seconds": 2.1230776119045913,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9713980438892085
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 41.74314622681741,
+    "grid_seconds": 2.1230776119045913,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9772335004520424
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 41.81680408973149,
+    "grid_seconds": 2.1230776119045913,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9824936303114983
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 41.88272805849677,
+    "grid_seconds": 2.1230776119045913,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9869318648804143
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 41.30621809055137,
+    "grid_seconds": 2.7291822331026196,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9575080134790828
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 41.711089461324036,
+    "grid_seconds": 2.7291822331026196,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9681926522561026
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 41.75670066568434,
+    "grid_seconds": 2.7291822331026196,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9735349716446124
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 41.83237320228688,
+    "grid_seconds": 2.7291822331026196,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9807676502013644
+  },
+  {
+    "name": "pre-bpe-8192",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 41.942236874704186,
+    "grid_seconds": 2.7291822331026196,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9862743486479822
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 44.9802512664331,
+    "grid_seconds": 0.4269373291172087,
+    "repetition": 0.005917159763313609,
+    "ratio": 0.999506862825676
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 44.98388296612898,
+    "grid_seconds": 0.4269373291172087,
+    "repetition": 0.005917159763313609,
+    "ratio": 1.002383496342566
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 45.0050120328803,
+    "grid_seconds": 0.4269373291172087,
+    "repetition": 0.005917159763313609,
+    "ratio": 1.0041094764526999
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 44.93673012741021,
+    "grid_seconds": 0.4269373291172087,
+    "repetition": 0.005917159763313609,
+    "ratio": 1.007068299498644
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.90401826798503,
+    "grid_seconds": 0.4269373291172087,
+    "repetition": 0.005917159763313609,
+    "ratio": 1.0088764691378318
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 44.978013481095466,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9912879099202762
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 45.099007905975576,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9969589874250021
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 45.19311414382459,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.999671241883784
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 45.15930963106974,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.004273855510808
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.99345439822308,
+    "grid_seconds": 1.132526437053457,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.0083833319635078
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 44.766902502842335,
+    "grid_seconds": 1.4617174759041518,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9863565381770363
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 45.01229080711027,
+    "grid_seconds": 1.4617174759041518,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9923563737979781
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 45.113915188008924,
+    "grid_seconds": 1.4617174759041518,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9949042491986521
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 45.128662848434416,
+    "grid_seconds": 1.4617174759041518,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.999835620941892
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.99450235984501,
+    "grid_seconds": 1.4617174759041518,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.0064929727952658
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 44.69822909014963,
+    "grid_seconds": 2.0707784979604185,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9831511465439303
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 44.943843600153365,
+    "grid_seconds": 2.0707784979604185,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9889866031067642
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 45.05483708227795,
+    "grid_seconds": 2.0707784979604185,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9920276156817621
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 45.0940133435111,
+    "grid_seconds": 2.0707784979604185,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.997863072244596
+  },
+  {
+    "name": "opus-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.99583417308817,
+    "grid_seconds": 2.0707784979604185,
+    "repetition": 0.013806706114398421,
+    "ratio": 1.005917646091888
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 43.75566428095975,
+    "grid_seconds": 0.7990046290215105,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9853702638283882
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.97593679374134,
+    "grid_seconds": 0.7990046290215105,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9884934659324403
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.96612519142138,
+    "grid_seconds": 0.7990046290215105,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9903016355716282
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 43.95391068257661,
+    "grid_seconds": 0.7990046290215105,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9918632366236542
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.07547986144353,
+    "grid_seconds": 0.7990046290215105,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9944933015533821
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 43.5092672260541,
+    "grid_seconds": 1.1104584019631147,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9702473904824526
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 43.753402535445645,
+    "grid_seconds": 1.1104584019631147,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9755075203419085
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 43.76738057010223,
+    "grid_seconds": 1.1104584019631147,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9782197748006904
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 43.91154335580544,
+    "grid_seconds": 1.1104584019631147,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9832333360729844
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.09064000956179,
+    "grid_seconds": 1.1104584019631147,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9885756554614942
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 43.36874502832375,
+    "grid_seconds": 1.51928503299132,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9654803977973206
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 43.68815914213217,
+    "grid_seconds": 1.51928503299132,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9732884030574505
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 43.74927159128864,
+    "grid_seconds": 1.51928503299132,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9779732062135283
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 43.90619613351879,
+    "grid_seconds": 1.51928503299132,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9826580093696063
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.10413172778552,
+    "grid_seconds": 1.51928503299132,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9892331716939262
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 43.38372578643594,
+    "grid_seconds": 1.8361447220668197,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9596449412344867
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 43.6558169943105,
+    "grid_seconds": 1.8361447220668197,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9667132407331306
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 43.69748287858275,
+    "grid_seconds": 1.8361447220668197,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9720555601216405
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 43.91691208701655,
+    "grid_seconds": 1.8361447220668197,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9780553957425824
+  },
+  {
+    "name": "distill-0.5",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.08262784946471,
+    "grid_seconds": 1.8361447220668197,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9850415057121723
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 42.85957986298962,
+    "grid_seconds": 0.4951871170196682,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9820004931371743
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.00920771965549,
+    "grid_seconds": 0.4951871170196682,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9870140544094682
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.01413143204743,
+    "grid_seconds": 0.4951871170196682,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9884934659324403
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 43.11367348629642,
+    "grid_seconds": 0.4951871170196682,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9901372565135201
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 43.08922391106042,
+    "grid_seconds": 0.4951871170196682,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9921098052108162
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 42.63708908084875,
+    "grid_seconds": 1.22737479605712,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9669598093202926
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 42.82922600817875,
+    "grid_seconds": 1.22737479605712,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.9746856250513685
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.89001725209003,
+    "grid_seconds": 1.22737479605712,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.9783019643297444
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.97822269983752,
+    "grid_seconds": 1.22737479605712,
+    "repetition": 0.023668639053254437,
+    "ratio": 0.9826580093696063
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 43.03169851692172,
+    "grid_seconds": 1.22737479605712,
+    "repetition": 0.026627218934911243,
+    "ratio": 0.9864387277060902
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 42.39837185203065,
+    "grid_seconds": 1.0841503001283854,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9589052354730008
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 42.63883615673134,
+    "grid_seconds": 1.0841503001283854,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9690967370756965
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 42.73908140749058,
+    "grid_seconds": 1.0841503001283854,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9742746774060984
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.87562559250574,
+    "grid_seconds": 1.0841503001283854,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9796169967946083
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.9454620255466,
+    "grid_seconds": 1.0841503001283854,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9833155256020383
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 42.34114542863862,
+    "grid_seconds": 0.5192105940077454,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9513437988000328
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 42.78405911898255,
+    "grid_seconds": 0.5192105940077454,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9677817046108326
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 42.91305021111081,
+    "grid_seconds": 0.5192105940077454,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9728774554121805
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.95771204910326,
+    "grid_seconds": 0.5192105940077454,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9791238596202844
+  },
+  {
+    "name": "distill-1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 43.014449692313484,
+    "grid_seconds": 0.5192105940077454,
+    "repetition": 0.02465483234714004,
+    "ratio": 0.9853702638283882
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 43.0117883589381,
+    "grid_seconds": 0.5026434538885951,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9880825182871702
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.30082034684085,
+    "grid_seconds": 0.5026434538885951,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9926851319141942
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.39890373960482,
+    "grid_seconds": 0.5026434538885951,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.997287745541218
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 43.429908055013115,
+    "grid_seconds": 0.5026434538885951,
+    "repetition": 0.013806706114398421,
+    "ratio": 1.000493137174324
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 43.42725026619315,
+    "grid_seconds": 0.5026434538885951,
+    "repetition": 0.015779092702169626,
+    "ratio": 1.0041094764526999
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 43.024057436368516,
+    "grid_seconds": 1.2326205531135201,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9778088271554204
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 43.415631126290165,
+    "grid_seconds": 1.2326205531135201,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9849593161831183
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 43.5618404341361,
+    "grid_seconds": 1.2326205531135201,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9898906879263581
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 43.67652420164677,
+    "grid_seconds": 1.2326205531135201,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9940823539081121
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 43.760092770299316,
+    "grid_seconds": 1.2326205531135201,
+    "repetition": 0.016765285996055226,
+    "ratio": 1.001890359168242
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 42.95480970666331,
+    "grid_seconds": 1.5729770979378372,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9690967370756965
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 43.38661163926644,
+    "grid_seconds": 1.5729770979378372,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9782197748006904
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 43.529082248701286,
+    "grid_seconds": 1.5729770979378372,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9839730418344703
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 43.65213556116027,
+    "grid_seconds": 1.5729770979378372,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9912879099202762
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 43.72458299872717,
+    "grid_seconds": 1.5729770979378372,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.998849346593244
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 43.0582811124106,
+    "grid_seconds": 2.089168210979551,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9666310512040766
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 43.50573452026015,
+    "grid_seconds": 2.089168210979551,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9755075203419085
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 43.63914544115657,
+    "grid_seconds": 2.089168210979551,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9821648721952824
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 43.74959674401259,
+    "grid_seconds": 2.089168210979551,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9895619298101422
+  },
+  {
+    "name": "soft-t1",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 43.79428669856458,
+    "grid_seconds": 2.089168210979551,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9969589874250021
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 43.123056864355604,
+    "grid_seconds": 0.8025314160622656,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9896441193391962
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.07589337284476,
+    "grid_seconds": 0.8025314160622656,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9916988575655461
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.14858709611182,
+    "grid_seconds": 0.8025314160622656,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9940823539081121
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 43.21625280094365,
+    "grid_seconds": 0.8025314160622656,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.997863072244596
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 43.14578336499138,
+    "grid_seconds": 0.8025314160622656,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.0
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 43.25586181879655,
+    "grid_seconds": 1.233904126798734,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9780553957425824
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 43.41636227525482,
+    "grid_seconds": 1.233904126798734,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9834799046601463
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 43.5264165974235,
+    "grid_seconds": 1.233904126798734,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9891509821648722
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 43.483188851001245,
+    "grid_seconds": 1.233904126798734,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9938357853209501
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 43.46525162273831,
+    "grid_seconds": 1.233904126798734,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.0
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 43.30619804366988,
+    "grid_seconds": 1.6485030848998576,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9681104627270486
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 43.40461441370699,
+    "grid_seconds": 1.6485030848998576,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9753431412838004
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 43.489568533692534,
+    "grid_seconds": 1.6485030848998576,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9805210816142024
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 43.35621661660957,
+    "grid_seconds": 1.6485030848998576,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9871784334675763
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 43.4684195500302,
+    "grid_seconds": 1.6485030848998576,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9950686282567601
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 43.097920958969716,
+    "grid_seconds": 2.1421197231393307,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9645763129777266
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 43.34959598334227,
+    "grid_seconds": 2.1421197231393307,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9727130763540724
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 43.45280981533004,
+    "grid_seconds": 2.1421197231393307,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9783841538587984
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 43.352016029793646,
+    "grid_seconds": 2.1421197231393307,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9861921591189282
+  },
+  {
+    "name": "soft-t2",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 43.408473741252436,
+    "grid_seconds": 2.1421197231393307,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9930138900304101
+  }
+]

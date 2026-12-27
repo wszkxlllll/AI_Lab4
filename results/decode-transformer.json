@@ -1,0 +1,662 @@
+[
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.353935130979096,
+    "grid_seconds": 0.6844484761822969,
+    "repetition": 0.028599605522682446,
+    "ratio": 1.003945097394592
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.042358724425334,
+    "grid_seconds": 0.8959610729943961,
+    "repetition": 0.03254437869822485,
+    "ratio": 1.00657516232432
+  },
+  {
+    "name": "long-transformer",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.2880430102266,
+    "grid_seconds": 0.8183596369344741,
+    "repetition": 0.021696252465483234,
+    "ratio": 1.0083833319635078
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.28808640533786,
+    "grid_seconds": 0.873840742977336,
+    "repetition": 0.02564102564102564,
+    "ratio": 1.008054573847292
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.08469946749852,
+    "grid_seconds": 0.674746016971767,
+    "repetition": 0.026627218934911243,
+    "ratio": 1.006328593737158
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 43.11254909028377,
+    "grid_seconds": 0.6008964299689978,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.999753431412838
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 44.28840542036662,
+    "grid_seconds": 1.0954712661914527,
+    "repetition": 0.02465483234714004,
+    "ratio": 0.9912057203912221
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 44.28897002200851,
+    "grid_seconds": 1.0954712661914527,
+    "repetition": 0.02564102564102564,
+    "ratio": 0.9958905235473001
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 44.292582174008196,
+    "grid_seconds": 1.0954712661914527,
+    "repetition": 0.026627218934911243,
+    "ratio": 0.997287745541218
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 44.301029929288376,
+    "grid_seconds": 1.0954712661914527,
+    "repetition": 0.028599605522682446,
+    "ratio": 1.001972548697296
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.11670843380494,
+    "grid_seconds": 1.0954712661914527,
+    "repetition": 0.03155818540433925,
+    "ratio": 1.0058354565628338
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 44.47840910985706,
+    "grid_seconds": 1.7678143188823014,
+    "repetition": 0.01873767258382643,
+    "ratio": 0.9784663433878524
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 44.49845461363065,
+    "grid_seconds": 1.7678143188823014,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9861921591189282
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 44.46712766525404,
+    "grid_seconds": 1.7678143188823014,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.9904660146297362
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 44.52335943305634,
+    "grid_seconds": 1.7678143188823014,
+    "repetition": 0.02465483234714004,
+    "ratio": 0.997287745541218
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.53886521158991,
+    "grid_seconds": 1.7678143188823014,
+    "repetition": 0.028599605522682446,
+    "ratio": 1.003369770691214
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 44.69937585833315,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.01873767258382643,
+    "ratio": 0.9720555601216405
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 44.523326351884904,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9806854606723103
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 44.523332160717516,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9850415057121723
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 44.498317275201295,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9911235308621682
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.719996649336004,
+    "grid_seconds": 2.4842673258390278,
+    "repetition": 0.027613412228796843,
+    "ratio": 0.998849346593244
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 44.5891605859761,
+    "grid_seconds": 3.3427654050756246,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9695898742500205
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 44.45399602666312,
+    "grid_seconds": 3.3427654050756246,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9795348072655544
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 44.496231550321376,
+    "grid_seconds": 3.3427654050756246,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9838086627763623
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 44.46068589989102,
+    "grid_seconds": 3.3427654050756246,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.9901372565135201
+  },
+  {
+    "name": "long-transformer-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.64870275435748,
+    "grid_seconds": 3.3427654050756246,
+    "repetition": 0.026627218934911243,
+    "ratio": 0.999835620941892
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 43.75066007436969,
+    "grid_seconds": 1.1157431690953672,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9909591518040601
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.85756186352714,
+    "grid_seconds": 1.1157431690953672,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9947398701405441
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.998174582629154,
+    "grid_seconds": 1.1157431690953672,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9969589874250021
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 44.10106174923704,
+    "grid_seconds": 1.1157431690953672,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.999753431412838
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 44.04110639948605,
+    "grid_seconds": 1.1157431690953672,
+    "repetition": 0.022682445759368838,
+    "ratio": 1.004027286923646
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 43.74153619358301,
+    "grid_seconds": 1.6928685139864683,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9778088271554204
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 43.78999228598997,
+    "grid_seconds": 1.6928685139864683,
+    "repetition": 0.01873767258382643,
+    "ratio": 0.9852880742993343
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 43.94899476639628,
+    "grid_seconds": 1.6928685139864683,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9882468973452783
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 44.030900502171555,
+    "grid_seconds": 1.6928685139864683,
+    "repetition": 0.022682445759368838,
+    "ratio": 0.9921919947398702
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.15239008691812,
+    "grid_seconds": 1.6928685139864683,
+    "repetition": 0.028599605522682446,
+    "ratio": 1.001150653406756
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 43.66575971856779,
+    "grid_seconds": 2.2703582590911537,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9713158543601546
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 43.74448850906743,
+    "grid_seconds": 2.2703582590911537,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9808498397304184
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 43.881276489594434,
+    "grid_seconds": 2.2703582590911537,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9841374208925783
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 43.984536075421154,
+    "grid_seconds": 2.2703582590911537,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9884934659324403
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.11755693784869,
+    "grid_seconds": 2.2703582590911537,
+    "repetition": 0.028599605522682446,
+    "ratio": 0.9995890523547301
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 43.59484282568751,
+    "grid_seconds": 3.28760158107616,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9667954302621846
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 43.73154494567487,
+    "grid_seconds": 3.28760158107616,
+    "repetition": 0.01873767258382643,
+    "ratio": 0.9771513109229885
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 43.8075677845412,
+    "grid_seconds": 3.28760158107616,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9814251664337963
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 43.957150919772864,
+    "grid_seconds": 3.28760158107616,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9864387277060902
+  },
+  {
+    "name": "long-transformer",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 44.00049065608259,
+    "grid_seconds": 3.28760158107616,
+    "repetition": 0.027613412228796843,
+    "ratio": 0.9968767978959481
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 43.59550506376047,
+    "grid_seconds": 1.0466371059883386,
+    "repetition": 0.023668639053254437,
+    "ratio": 0.9848771266540642
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 43.741060152348496,
+    "grid_seconds": 1.0466371059883386,
+    "repetition": 0.02564102564102564,
+    "ratio": 0.9889866031067642
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 43.79404178478067,
+    "grid_seconds": 1.0466371059883386,
+    "repetition": 0.02564102564102564,
+    "ratio": 0.9909591518040601
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 43.841003644627506,
+    "grid_seconds": 1.0466371059883386,
+    "repetition": 0.028599605522682446,
+    "ratio": 0.9944111120243281
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 43.88612708564647,
+    "grid_seconds": 1.0466371059883386,
+    "repetition": 0.029585798816568046,
+    "ratio": 0.999835620941892
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 43.45313294547466,
+    "grid_seconds": 1.714842775138095,
+    "repetition": 0.020710059171597635,
+    "ratio": 0.9741102983479905
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 43.8098843887258,
+    "grid_seconds": 1.714842775138095,
+    "repetition": 0.023668639053254437,
+    "ratio": 0.9806854606723103
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 43.903167847653705,
+    "grid_seconds": 1.714842775138095,
+    "repetition": 0.02564102564102564,
+    "ratio": 0.9858634010027123
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 43.99518636747929,
+    "grid_seconds": 1.714842775138095,
+    "repetition": 0.02564102564102564,
+    "ratio": 0.9919454261527082
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 44.15142902412006,
+    "grid_seconds": 1.714842775138095,
+    "repetition": 0.029585798816568046,
+    "ratio": 0.999835620941892
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 43.390649929903994,
+    "grid_seconds": 2.4501090131234378,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9681104627270486
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 43.695472650273274,
+    "grid_seconds": 2.4501090131234378,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9750965726966384
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 43.946267163054145,
+    "grid_seconds": 2.4501090131234378,
+    "repetition": 0.01873767258382643,
+    "ratio": 0.9814251664337963
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 43.851528233094555,
+    "grid_seconds": 2.4501090131234378,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9878359497000082
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 44.09928799192911,
+    "grid_seconds": 2.4501090131234378,
+    "repetition": 0.026627218934911243,
+    "ratio": 0.9969589874250021
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 43.225200919656864,
+    "grid_seconds": 3.222977265017107,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9630147119257007
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 43.508970617672475,
+    "grid_seconds": 3.222977265017107,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9718089915344785
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 43.77189699148042,
+    "grid_seconds": 3.222977265017107,
+    "repetition": 0.01972386587771203,
+    "ratio": 0.9786307224459604
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 43.78449805372282,
+    "grid_seconds": 3.222977265017107,
+    "repetition": 0.021696252465483234,
+    "ratio": 0.9855346428864963
+  },
+  {
+    "name": "pre-rms-rope-swiglu",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 43.99716520187728,
+    "grid_seconds": 3.222977265017107,
+    "repetition": 0.02465483234714004,
+    "ratio": 0.9946576806114901
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "method": "word",
+    "vocab": 4096,
+    "lang": "de",
+    "words": 24329,
+    "rare": 17896,
+    "mean": 12.54733727810651,
+    "unk": 0.06177788257486442
+  },
+  {
+    "method": "word",
+    "vocab": 4096,
+    "lang": "en",
+    "words": 14446,
+    "rare": 8738,
+    "mean": 13.062130177514794,
+    "unk": 0.03065307663269158
+  },
+  {
+    "method": "bpe",
+    "vocab": 4096,
+    "lang": "de",
+    "words": 24329,
+    "rare": 17896,
+    "mean": 15.67061143984221,
+    "unk": 0.0
+  },
+  {
+    "method": "bpe",
+    "vocab": 4096,
+    "lang": "en",
+    "words": 14446,
+    "rare": 8738,
+    "mean": 14.41222879684418,
+    "unk": 0.0
+  },
+  {
+    "method": "bpe",
+    "vocab": 8192,
+    "lang": "de",
+    "words": 24329,
+    "rare": 17896,
+    "mean": 14.514792899408285,
+    "unk": 0.0
+  },
+  {
+    "method": "bpe",
+    "vocab": 8192,
+    "lang": "en",
+    "words": 14446,
+    "rare": 8738,
+    "mean": 13.797830374753453,
+    "unk": 0.0
+  },
+  {
+    "method": "bpe",
+    "vocab": 16384,
+    "lang": "de",
+    "words": 24329,
+    "rare": 17896,
+    "mean": 13.833333333333334,
+    "unk": 0.0
+  },
+  {
+    "method": "bpe",
+    "vocab": 16384,
+    "lang": "en",
+    "words": 14446,
+    "rare": 8738,
+    "mean": 13.554240631163708,
+    "unk": 0.0
+  },
+  {
+    "method": "unigram",
+    "vocab": 4096,
+    "lang": "de",
+    "words": 24329,
+    "rare": 17896,
+    "mean": 16.42603550295858,
+    "unk": 0.0
+  },
+  {
+    "method": "unigram",
+    "vocab": 4096,
+    "lang": "en",
+    "words": 14446,
+    "rare": 8738,
+    "mean": 14.853057199211046,
+    "unk": 0.0
+  }
+]

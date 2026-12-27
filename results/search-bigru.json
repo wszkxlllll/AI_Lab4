@@ -1,0 +1,23 @@
+{
+  "validation_epoch": 6,
+  "scores": {
+    "bigru-grid-00": 33.058142439483184,
+    "bigru-grid-01": 33.413594519476646,
+    "bigru-grid-02": 33.75080114004161,
+    "bigru-grid-03": 33.174107821188976,
+    "bigru-grid-04": 37.885761141277875,
+    "bigru-grid-05": 37.88323640918299,
+    "bigru-grid-06": 37.88200949897202,
+    "bigru": 38.01160924018441,
+    "bigru-grid-08": 38.69783957771481,
+    "bigru-grid-09": 39.062028912549316,
+    "bigru-grid-10": 38.44458251860901,
+    "bigru-grid-11": 39.18958838005501
+  },
+  "shortlist": [
+    "bigru-grid-11",
+    "bigru-grid-09",
+    "bigru-grid-08"
+  ],
+  "selected": "bigru"
+}

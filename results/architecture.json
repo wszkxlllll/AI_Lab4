@@ -1,0 +1,11 @@
+{
+  "combined": "pre-rms-rope-swiglu",
+  "models": [
+    "post",
+    "pre",
+    "pre-rms",
+    "pre-rope",
+    "pre-swiglu",
+    "pre-rms-rope-swiglu"
+  ]
+}

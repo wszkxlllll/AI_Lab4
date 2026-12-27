@@ -1,0 +1,662 @@
+[
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.83422621055719,
+    "grid_seconds": 0.8998835352249444,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.00205473822635
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.23826633167735,
+    "grid_seconds": 0.5357611721847206,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.008054573847292
+  },
+  {
+    "name": "bigru",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.751332969041286,
+    "grid_seconds": 0.26061955792829394,
+    "repetition": 0.01775147928994083,
+    "ratio": 1.0117531026547217
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.78081518901927,
+    "grid_seconds": 0.5680644491221756,
+    "repetition": 0.016765285996055226,
+    "ratio": 1.0110955864222897
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 41.17124470891197,
+    "grid_seconds": 0.5576989778783172,
+    "repetition": 0.016765285996055226,
+    "ratio": 1.0057532670337799
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "average",
+    "beam": 1,
+    "alpha": 0.0,
+    "bleu": 40.79622823211732,
+    "grid_seconds": 0.6517781910952181,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0147941152297197
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 42.01199807763627,
+    "grid_seconds": 0.8173405139241368,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9913700994493302
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 42.14930899399331,
+    "grid_seconds": 0.8173405139241368,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9944933015533821
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 42.30894288407053,
+    "grid_seconds": 0.8173405139241368,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.997041176954056
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 42.3542049637303,
+    "grid_seconds": 0.8173405139241368,
+    "repetition": 0.011834319526627219,
+    "ratio": 1.000082189529054
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 42.35012417504549,
+    "grid_seconds": 0.8173405139241368,
+    "repetition": 0.01282051282051282,
+    "ratio": 1.002547875400674
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 42.42441026160435,
+    "grid_seconds": 1.1973415280226618,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9773156899810964
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 42.71060855760389,
+    "grid_seconds": 1.1973415280226618,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9846305580669023
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.85035723402169,
+    "grid_seconds": 1.1973415280226618,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9889866031067642
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.89478674979143,
+    "grid_seconds": 1.1973415280226618,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9932604586175722
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 42.91351398979729,
+    "grid_seconds": 1.1973415280226618,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.998027451302704
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 42.28972036432531,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9718089915344785
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 42.67816597413343,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9804388920851483
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 42.86939079569137,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9858634010027123
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.9529606869364,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.015779092702169626,
+    "ratio": 0.9900550669844662
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.92302526893546,
+    "grid_seconds": 1.6722696800716221,
+    "repetition": 0.01775147928994083,
+    "ratio": 0.9960549026054081
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 42.286974571969786,
+    "grid_seconds": 2.0700745759531856,
+    "repetition": 0.011834319526627219,
+    "ratio": 0.9667132407331306
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 42.62492273058094,
+    "grid_seconds": 2.0700745759531856,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9777266376263664
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 42.794836196172476,
+    "grid_seconds": 2.0700745759531856,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9829867674858223
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.85913388957358,
+    "grid_seconds": 2.0700745759531856,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.9874250020547383
+  },
+  {
+    "name": "long-rnn-drop25",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 42.823175580659054,
+    "grid_seconds": 2.0700745759531856,
+    "repetition": 0.016765285996055226,
+    "ratio": 0.9939179748500041
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 42.43524457641843,
+    "grid_seconds": 1.3407113018911332,
+    "repetition": 0.013806706114398421,
+    "ratio": 0.9979452617736501
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 42.44475611494858,
+    "grid_seconds": 1.3407113018911332,
+    "repetition": 0.013806706114398421,
+    "ratio": 1.002219117284458
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 42.37547247807148,
+    "grid_seconds": 1.3407113018911332,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.005013561272294
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 42.360722563334335,
+    "grid_seconds": 1.3407113018911332,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0077258157310758
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 42.15796643745134,
+    "grid_seconds": 1.3407113018911332,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0124928084162077
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 42.46105540360092,
+    "grid_seconds": 1.2595421068836004,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9878359497000082
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 42.68000909666897,
+    "grid_seconds": 1.2595421068836004,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.99671241883784
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.81292445184478,
+    "grid_seconds": 1.2595421068836004,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.0
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.75223028884984,
+    "grid_seconds": 1.2595421068836004,
+    "repetition": 0.011834319526627219,
+    "ratio": 1.006821730911482
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 42.559882260505724,
+    "grid_seconds": 1.2595421068836004,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.0129859455905317
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 42.469643194496676,
+    "grid_seconds": 1.4927666741423309,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9806854606723103
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 42.7615321022612,
+    "grid_seconds": 1.4927666741423309,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9906303936878442
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 42.80124899780641,
+    "grid_seconds": 1.4927666741423309,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9955617654310841
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.87423644684782,
+    "grid_seconds": 1.4927666741423309,
+    "repetition": 0.010848126232741617,
+    "ratio": 1.002630064929728
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.72398734163768,
+    "grid_seconds": 1.4927666741423309,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.009944933015534
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 42.2875326806114,
+    "grid_seconds": 2.2102727021556348,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9754253308128544
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 42.57736734378844,
+    "grid_seconds": 2.2102727021556348,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9855346428864963
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 42.68543543980754,
+    "grid_seconds": 2.2102727021556348,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9907125832168981
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.86173469711853,
+    "grid_seconds": 2.2102727021556348,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.997780882715542
+  },
+  {
+    "name": "bigru",
+    "weights": "average",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 42.834445610703064,
+    "grid_seconds": 2.2102727021556348,
+    "repetition": 0.016765285996055226,
+    "ratio": 1.007314868085806
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.0,
+    "bleu": 41.695242358494276,
+    "grid_seconds": 0.5116770970635116,
+    "repetition": 0.01282051282051282,
+    "ratio": 0.9914522889783841
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.4,
+    "bleu": 41.879607940141675,
+    "grid_seconds": 0.5116770970635116,
+    "repetition": 0.014792899408284023,
+    "ratio": 0.99753431412838
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.6,
+    "bleu": 41.96962477489263,
+    "grid_seconds": 0.5116770970635116,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.000657516232432
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 0.8,
+    "bleu": 41.98246149495964,
+    "grid_seconds": 0.5116770970635116,
+    "repetition": 0.014792899408284023,
+    "ratio": 1.00287663351689
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 2,
+    "alpha": 1.0,
+    "bleu": 41.86665537930929,
+    "grid_seconds": 0.5116770970635116,
+    "repetition": 0.015779092702169626,
+    "ratio": 1.005917646091888
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.0,
+    "bleu": 41.74432344471797,
+    "grid_seconds": 1.1358563681133091,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9807676502013644
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.4,
+    "bleu": 42.291147517304346,
+    "grid_seconds": 1.1358563681133091,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9920276156817621
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.6,
+    "bleu": 42.314743784322395,
+    "grid_seconds": 1.1358563681133091,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9968767978959481
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 0.8,
+    "bleu": 42.42400128228134,
+    "grid_seconds": 1.1358563681133091,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.998438398947974
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 4,
+    "alpha": 1.0,
+    "bleu": 42.4371715023241,
+    "grid_seconds": 1.1358563681133091,
+    "repetition": 0.011834319526627219,
+    "ratio": 1.0055066984466179
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.0,
+    "bleu": 41.65745949082948,
+    "grid_seconds": 1.5628219929058105,
+    "repetition": 0.009861932938856016,
+    "ratio": 0.9723021287088025
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.4,
+    "bleu": 42.14803115393013,
+    "grid_seconds": 1.5628219929058105,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9833155256020383
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.6,
+    "bleu": 42.203455459734116,
+    "grid_seconds": 1.5628219929058105,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.9898084983973042
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 0.8,
+    "bleu": 42.327004136985394,
+    "grid_seconds": 1.5628219929058105,
+    "repetition": 0.010848126232741617,
+    "ratio": 0.994328922495274
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 6,
+    "alpha": 1.0,
+    "bleu": 42.5229098687827,
+    "grid_seconds": 1.5628219929058105,
+    "repetition": 0.011834319526627219,
+    "ratio": 1.002547875400674
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.0,
+    "bleu": 41.65088643389177,
+    "grid_seconds": 2.272374611115083,
+    "repetition": 0.006903353057199211,
+    "ratio": 0.9668776197912387
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.4,
+    "bleu": 42.18546114783215,
+    "grid_seconds": 2.272374611115083,
+    "repetition": 0.007889546351084813,
+    "ratio": 0.9780553957425824
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.6,
+    "bleu": 42.2676127863146,
+    "grid_seconds": 2.272374611115083,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9847949371250103
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 0.8,
+    "bleu": 42.35933236854786,
+    "grid_seconds": 2.272374611115083,
+    "repetition": 0.008875739644970414,
+    "ratio": 0.9910413413331142
+  },
+  {
+    "name": "bigru-lr15",
+    "weights": "best",
+    "beam": 8,
+    "alpha": 1.0,
+    "bleu": 42.584474351430394,
+    "grid_seconds": 2.272374611115083,
+    "repetition": 0.009861932938856016,
+    "ratio": 1.000246568587162
+  }
+]

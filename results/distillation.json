@@ -1,0 +1,4 @@
+{
+  "teacher": "pre-rms-rope-swiglu",
+  "student": "bigru"
+}

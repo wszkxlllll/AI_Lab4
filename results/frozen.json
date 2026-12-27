@@ -1,0 +1,196 @@
+{
+  "models": {
+    "gru": {
+      "name": "gru",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 26.93772337512023,
+      "sha256": "54dabd32ccd7a106ce82043d7b5b8b7360dae82990baf3fa9bb50def14aee478"
+    },
+    "lstm": {
+      "name": "lstm",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 23.62452201337415,
+      "sha256": "a2a05170353feb1f68943b1024a90a4b3da6b4f7d8b1fb05adce7b3ea69f9d17"
+    },
+    "attention": {
+      "name": "attention",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 38.34026717367873,
+      "sha256": "c804a83c23f213df0048856a1a4dcdbeb609e245e8c57d6255a364f3521a859d"
+    },
+    "bigru": {
+      "name": "bigru",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 41.751332969041286,
+      "sha256": "84acdc3cb689f2130348a43e6787369b4d4ec503c92cdfbacd92ff7fd978cf36"
+    },
+    "additive": {
+      "name": "additive",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 39.385515111963564,
+      "sha256": "55e57e3afc9e95512d8ba0473997581f6d7297211449ea360982b27b67616817"
+    },
+    "post": {
+      "name": "post",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 39.794939915325855,
+      "sha256": "f9f813f43f24b31ace63043f298ab491af6a9a2cf1e1fd59891198ab714f1927"
+    },
+    "pre": {
+      "name": "pre",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 41.04562690212768,
+      "sha256": "da73a5ac72371ea7b26e46434964a31807d7bda827fd5b09c78950cccf82997c"
+    },
+    "pre-rms": {
+      "name": "pre-rms",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 41.56460249229686,
+      "sha256": "8e9546ac9b6cc7001453dd1424d7d4d26d31361dfcbf9bb6e14892c053876536"
+    },
+    "pre-rope": {
+      "name": "pre-rope",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 42.35923634905419,
+      "sha256": "d37cf9e4a2528522bdc22c4dcdbdd37e1ee44d710deefff127e5a33665cfb1d0"
+    },
+    "pre-swiglu": {
+      "name": "pre-swiglu",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 41.69086583705577,
+      "sha256": "89abd01c7a8ef916740bbb32348a0f8d557c5527a73cc95e7d14eebe7c113f28"
+    },
+    "pre-rms-rope-swiglu": {
+      "name": "pre-rms-rope-swiglu",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 43.08469946749852,
+      "sha256": "5311a705c98e665a8464a5f1c1d28f81b10c64a42a37bfbe0fc610de6a6756ed"
+    },
+    "distill-1": {
+      "name": "distill-1",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 42.79198309432964,
+      "sha256": "d881bfba1e7489a56450abbf6d58d82cc00108a6b9df97bc54e5fcda6254a88e"
+    },
+    "distill-0.5": {
+      "name": "distill-0.5",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 43.660953775114194,
+      "sha256": "dc3c3cbd38e6f535320edd86b07829173bfe185c7e1887fe402e285d12ead6e7"
+    },
+    "soft-t1": {
+      "name": "soft-t1",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 42.563192172055864,
+      "sha256": "0a13da24d70c716087d820bd9ae2d98615becaf9dda82a7e1246a177d5719b8a"
+    },
+    "soft-t2": {
+      "name": "soft-t2",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 42.48227733980954,
+      "sha256": "fdeb02845ece9e8008b60dc2d24d3ea26293d518dd96f87c95db1ac906d1e47f"
+    },
+    "opus-1": {
+      "name": "opus-1",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 44.14702254996583,
+      "sha256": "a247458613a67bd3c87abfb2d8685a17f20d03d1b83165c3b5ab2131bf019366"
+    },
+    "opus-0.5": {
+      "name": "opus-0.5",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 43.86959705808789,
+      "sha256": "15600238aff8f1c9dd3b69654e1e953963cdc0d0acc94998334912e1471f8305"
+    },
+    "opus-transformer-1": {
+      "name": "opus-transformer-1",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 44.55385610150857,
+      "sha256": "e337e07202c929d83e371d1d71036e1fce95dcf35d2e4225a4d399e721ae9a89"
+    },
+    "opus-transformer-0.5": {
+      "name": "opus-transformer-0.5",
+      "weights": "best",
+      "beam": 1,
+      "alpha": 0.0,
+      "bleu": 44.197747402069055,
+      "sha256": "3160b6f1abcd76af5d12458d6f208fbb2834e7e02919daa926a5772a64eb5c99"
+    },
+    "selected-rnn": {
+      "name": "long-rnn-drop25",
+      "weights": "best",
+      "beam": 6,
+      "alpha": 0.8,
+      "bleu": 42.9529606869364,
+      "sha256": "bc6478232d6369c1613bb3d407212d7d88a52bd63db3f7188a12b2879411a9cd"
+    },
+    "selected-transformer": {
+      "name": "long-transformer-drop25",
+      "weights": "best",
+      "beam": 6,
+      "alpha": 1.0,
+      "bleu": 44.719996649336004,
+      "sha256": "9136ef49281aa3e541ebf389b70df9b1d70b61e56c8b1af841771304d3032c23"
+    },
+    "selected-extra": {
+      "name": "opus-0.5",
+      "weights": "best",
+      "beam": 4,
+      "alpha": 0.6,
+      "bleu": 45.19311414382459,
+      "sha256": "15600238aff8f1c9dd3b69654e1e953963cdc0d0acc94998334912e1471f8305"
+    }
+  },
+  "primary": "extra",
+  "external": {
+    "direct": 39.91705577316825,
+    "adapted": [
+      48.605155300020016,
+      49.16450246684385,
+      49.91876607752262,
+      49.51071633443183
+    ],
+    "width": 4,
+    "beam4": 50.37565672935975,
+    "best": 50.37565672935975,
+    "params": 74410496,
+    "student": "bigru",
+    "sha256": "55eca6f26f302e3e2cede3449c7fcff7c277e60a15c2d62e9f79bb071a785bbf"
+  }
+}

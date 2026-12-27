@@ -1,0 +1,14 @@
+torch==2.5.1
+numpy==1.26.4
+requests>=2.31,<3
+sacrebleu==2.5.1
+sentencepiece==0.2.3
+rouge-score==0.1.2
+bert-score==0.3.13
+transformers==4.57.3
+huggingface-hub>=0.34,<1
+safetensors>=0.4.3
+matplotlib==3.9.2
+pandas==2.2.3
+sacremoses==0.2.0
+cloudpickle>=2

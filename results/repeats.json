@@ -1,0 +1,8 @@
+[
+  "gru",
+  "attention",
+  "bigru",
+  "post",
+  "pre",
+  "pre-rms-rope-swiglu"
+]

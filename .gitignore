@@ -1,0 +1,15 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+/code/*
+!/code/*.py
+!/results/
+/results/*
+!/results/*.json
+/results/maps.json
+/results/colors.json
+!/results/learning.png
+!/results/length.png
+!/results/beam.png
